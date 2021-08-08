@@ -94,3 +94,11 @@ Các bạn có thể thực hành trực tiếp trên trang web, nhưng tôi khu
 
 
 
+**Chúc các bạn học vui và cùng đóng góp chia sẻ những thông tin bổ ích vào Wiki này của ISCM - Seminar.**
+
+Cám ơn!
+
+
+Nam Le
+https://namkyodai.github.io
+https://github.com/namkyodai
